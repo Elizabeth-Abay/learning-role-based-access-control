@@ -1,0 +1,34 @@
+GET http://localhost:3000/dashboard
+Content-Type: application/json
+
+{
+    "id" : 2
+}
+
+
+
+###
+# now we need to give the role based access
+ 
+
+GET http://localhost:3000/admin
+Content-Type: application/json
+
+{
+    "id" : 2
+}
+
+
+# first this req.user = null but idc
+# so lets make only logged in users have an access to this
+
+
+# GET http://localhost:3000 this route is accessible by both
+
+###
+GET http://localhost:3000/projects/1
+Content-Type: application/json
+
+{
+    "id" : 2
+}
